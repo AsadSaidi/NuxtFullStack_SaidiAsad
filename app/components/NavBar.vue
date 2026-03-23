@@ -13,7 +13,10 @@ const { loggedIn, user, session, fetch, clear, openInPopup } = useUserSession();
         >Logout</UButton
       >
     </div>
-    <div v-else>
+    <div v-else class="flex items-center gap-2">
+      <UButton as-child variant="ghost">
+        <NuxtLink to="/register">Register</NuxtLink>
+      </UButton>
       <UButton as-child>
         <NuxtLink to="/login">Login</NuxtLink>
       </UButton>

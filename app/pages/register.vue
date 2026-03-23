@@ -72,6 +72,10 @@ watch(loggedIn, () => {
 
       <UButton type="submit" block> Submit </UButton>
     </UForm>
+    <p class="text-sm text-center mt-4">
+      Already have an account?
+      <NuxtLink to="/login" class="text-primary hover:underline"> Login </NuxtLink>
+    </p>
 
     <UButton
       variant="outline"
