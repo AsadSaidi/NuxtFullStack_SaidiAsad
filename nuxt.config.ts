@@ -18,8 +18,10 @@ export default defineNuxtConfig({
     session: {
       maxAge: 60 * 60 * 24 * 7, // 7 días
       cookie: {
-        sameSite: "none",
-        secure: false, // En producción con HTTPS cámbialo a true
+        // En dev (http://localhost:*), SameSite=Lax funciona y evita el requisito
+        // moderno de que SameSite=None deba ir acompañado de Secure (HTTPS).
+        sameSite: "lax",
+        secure: false, // En producción con HTTPS cámbialo a true (y SameSite puede ser "none")
       },
     },
     oauth: {
